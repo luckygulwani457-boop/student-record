@@ -1,0 +1,20 @@
+#include <stdio.h>
+
+int main(){
+    FILE *fp;
+    char name[30];
+    int age;
+
+    fp = fopen("students.txt","a");
+
+    printf("Name: ");
+    scanf("%s",name);
+    printf("Age: ");
+    scanf("%d",&age);
+
+    fprintf(fp,"%s %d\n",name,age);
+    fclose(fp);
+
+    printf("Saved Successfully\n");
+    return 0;
+}
